@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto Final: Cyberbullying - Cultura Digital II</title>
+    <style>
+        /* Estilos Generales - Paleta: Azul, Negro, Blanco */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f6f9;
+            color: #222;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            color: #fff;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: #00d2ff;
+            font-weight: 300;
+        }
+
+        /* Menú de Navegación */
+        nav {
+            background-color: #0f2027;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            flex-wrap: wrap;
+        }
+
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            padding: 15px 20px;
+            display: block;
+            font-size: 0.95rem;
+            font-weight: 500;
+            transition: background 0.3s, color 0.3s;
+        }
+
+        nav ul li a:hover {
+            background-color: #00d2ff;
+            color: #0f2027;
+        }
+
+        /* Contenedor Principal */
+        .container {
+            max-width: 1100px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        /* Secciones y Tarjetas */
+        section {
+            background: #fff;
+            padding: 40px;
+            margin-bottom: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+            border-left: 5px solid #203a43;
+        }
+
+        section h2 {
+            color: #203a43;
+            margin-bottom: 20px;
+            font-size: 1.8rem;
+            border-bottom: 2px solid #f0f2f5;
+            padding-bottom: 10px;
+        }
+
+        section h3 {
+            color: #2c5364;
+            margin: 20px 0 10px 0;
+            font-size: 1.3rem;
+        }
+
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        /* Listas Estilizadas */
+        ul.styled-list, ol.styled-list {
+            margin-left: 20px;
+            margin-bottom: 20px;
+        }
+
+        ul.styled-list li, ol.styled-list li {
+            margin-bottom: 8px;
+            position: relative;
+        }
+
+        /* Grid para Causas/Consecuencias */
+        .grid-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .card {
+            background: #f8fafc;
+            padding: 20px;
+            border-radius: 6px;
+            border: 1px solid #e2e8f0;
+            border-top: 3px solid #00d2ff;
+        }
+
+        .card h4 {
+            color: #0f2027;
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+        }
+
+        /* Sección de Ayuda / Alerta */
+        .alert-box {
+            background-color: #e0f2fe;
+            border-left: 5px solid #00d2ff;
+            padding: 20px;
+            border-radius: 4px;
+            margin-top: 20px;
+        }
+
+        .alert-box ol {
+            margin-left: 20px;
+        }
+
+        /* Enlaces de Fuentes */
+        .sources-list a {
+            color: #0077b6;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .sources-list a:hover {
+            text-decoration: underline;
+        }
+
+        /* Pie de página */
+        footer {
+            background-color: #0f2027;
+            color: #fff;
+            text-align: center;
+            padding: 25px;
+            margin-top: 50px;
+            font-size: 0.9rem;
+        }
+
+        footer p {
+            text-align: center;
+            margin: 0;
+        }
+
+        /* Responsivo */
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+                text-align: center;
+            }
+            header h1 {
+                font-size: 2rem;
+            }
+            section {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Encabezado / Inicio -->
+    <header id="inicio">
+        <h1>PROYECTO FINAL DE CULTURA DIGITAL II</h1>
+        <p>Tema: Cyberbullying (Ciberacoso)</p>
+    </header>
+
+    <!-- Menú de Navegación -->
+    <nav>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#que-es">¿Qué es?</a></li>
+            <li><a href="#justificacion">Justificación</a></li>
+            <li><a href="#causas">Causas</a></li>
+            <li><a href="#consecuencias">Consecuencias</a></li>
+            <li><a href="#prevencion">Prevención y Redes</a></li>
+            <li><a href="#recomendaciones">Recomendaciones</a></li>
+            <li><a href="#fuentes">Fuentes y Contacto</a></li>
+        </ul>
+    </nav>
+
+    <!-- Contenido Principal -->
+    <div class="container">
+
+        <!-- 1. Tema Seleccionado -->
+        <section id="que-es">
+            <h2>1. Tema Seleccionado: El Cyberbullying</h2>
+            <p>El cyberbullying, también conocido como ciberacoso, es una forma de violencia digital que ocurre a través de internet, redes sociales, videojuegos, mensajes y otras plataformas tecnológicas. Este problema afecta principalmente a niños, adolescentes y jóvenes, aunque cualquier persona puede ser víctima. El cyberbullying incluye insultos, amenazas, difusión de rumores, publicación de fotografías sin permiso, exclusión social en línea, robo de identidad y humillaciones públicas mediante medios digitales.</p>
+            <p>Actualmente, el uso constante de teléfonos celulares y redes sociales ha provocado que muchas personas estén conectadas prácticamente todo el día. Esto hace que el acoso no termine cuando la víctima llega a casa, sino que continúe las 24 horas. Por esta razón, el cyberbullying se considera uno de los problemas más graves relacionados con la cultura digital.</p>
+            <p>Este tema es importante porque afecta la salud emocional, mental y social de quienes lo sufren. Muchas víctimas desarrollan ansiedad, depresión, baja autoestima, miedo e incluso problemas académicos y familiares. Además, el cyberbullying puede dejar consecuencias a largo plazo en la vida de las personas.</p>
+            <p><strong>Objetivo de la investigación:</strong> Informar sobre las causas, consecuencias y posibles soluciones del cyberbullying, así como crear conciencia sobre el uso responsable de la tecnología y las redes sociales.</p>
+            
+            <h3>Tipos de cyberbullying:</h3>
+            <ul class="styled-list">
+                <li><strong>Hostigamiento:</strong> Envío constante de mensajes ofensivos.</li>
+                <li><strong>Exclusión:</strong> Dejar fuera a una persona de grupos o conversaciones.</li>
+                <li><strong>Suplantación de identidad:</strong> Hacerse pasar por otra persona.</li>
+                <li><strong>Difamación:</strong> Publicar rumores o información falsa.</li>
+                <li><strong>Ciberpersecución:</strong> Vigilancia constante y amenazas.</li>
+                <li><strong>Publicación de contenido privado:</strong> Compartir fotos o videos sin permiso.</li>
+            </ul>
+        </section>
+
+        <!-- 2. Justificación -->
+        <section id="justificacion">
+            <h2>2. Justificación del Tema</h2>
+            <p>Elegimos el tema del cyberbullying porque es un problema muy presente en la vida de los jóvenes. En la actualidad, millones de adolescentes utilizan redes sociales como Instagram, TikTok, Facebook, Snapchat y WhatsApp para comunicarse y compartir contenido. Aunque estas plataformas tienen muchas ventajas, también pueden convertirse en espacios donde se realizan ataques, burlas y humillaciones hacia otras personas.</p>
+            <p>Este tema es importante porque muchas veces el cyberbullying pasa desapercibido. Algunas víctimas sienten miedo de hablar o creen que nadie las entenderá. Además, muchas personas consideran que las agresiones en internet “no son reales”, cuando en realidad pueden afectar gravemente las emociones y la salud mental.</p>
+            <p>La adolescencia es una etapa donde las opiniones de otras personas tienen gran impacto emocional. Los comentarios ofensivos, rumores o amenazas pueden dañar la autoestima y afectar la manera en que los jóvenes se relacionan con los demás.</p>
+            <p><strong>Relación con el PAEC-PEC del plantel:</strong> Este proyecto se relaciona directamente porque promueve la convivencia sana, el respeto, la inclusión y el uso responsable de las tecnologías digitales. A través de este proyecto se busca crear conciencia sobre la importancia de utilizar internet de forma positiva y segura, fomentando valores como la empatía, el respeto y la responsabilidad digital.</p>
+        </section>
+
+        <!-- 3. Causas -->
+        <section id="causas">
+            <h2>3. Causas del Cyberbullying</h2>
+            <p>Existen muchas razones por las que ocurre el cyberbullying. Algunas personas buscan sentirse superiores, llamar la atención o descargar frustraciones personales. Las causas más comunes se detallan a continuación:</p>
+            
+            <div class="grid-cards">
+                <div class="card">
+                    <h4>1. Falta de empatía</h4>
+                    <p>Muchas personas no piensan en el daño que pueden causar sus comentarios. La distancia física y el anonimato hacen que algunos crean que sus acciones no tienen consecuencias.</p>
+                </div>
+                <div class="card">
+                    <h4>2. Problemas familiares</h4>
+                    <p>La falta de comunicación, violencia familiar o ausencia de supervisión pueden influir en conductas agresivas.</p>
+                </div>
+                <div class="card">
+                    <h4>3. Influencia social</h4>
+                    <p>Algunos jóvenes participan en el cyberbullying para encajar en un grupo o evitar ser rechazados.</p>
+                </div>
+                <div class="card">
+                    <h4>4. Uso excesivo de redes sociales</h4>
+                    <p>El tiempo prolongado en internet aumenta la exposición a conflictos digitales.</p>
+                </div>
+                <div class="card">
+                    <h4>5. Falta de educación digital</h4>
+                    <p>Muchas personas desconocen cómo usar internet de manera responsable y segura.</p>
+                </div>
+                <div class="card">
+                    <h4>6. Deseo de popularidad / Problemas emocionales</h4>
+                    <p>Buscar obtener likes o atención mediante burlas, o atacar a otros para sentirse mejor debido a inseguridades propias.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Consecuencias -->
+        <section id="consecuencias">
+            <h2>4. Consecuencias del Cyberbullying</h2>
+            <p>El cyberbullying tiene consecuencias graves tanto para la víctima como para el agresor y la sociedad en general.</p>
+            
+            <ul class="styled-list">
+                <li><strong>Consecuencias emocionales:</strong> Tristeza, ansiedad, miedo, estrés, depresión y sentimientos de soledad o inseguridad.</li>
+                <li><strong>Consecuencias académicas:</strong> Baja en el rendimiento escolar debido a la falta de concentración y motivación.</li>
+                <li><strong>Consecuencias sociales y físicas:</strong> Aislamiento, pérdida de confianza en los demás, dolores de cabeza, problemas de sueño y cansancio derivado del estrés.</li>
+                <li><strong>Consecuencias extremas:</strong> Problemas psicológicos severos que requieren apoyo profesional continuo.</li>
+                <li><strong>Para los agresores:</strong> Pueden enfrentar consecuencias legales, escolares y sociales de gravedad.</li>
+            </ul>
+
+            <h3>Importancia de la salud mental y responsabilidad</h3>
+            <p>La salud mental es fundamental en la era digital. El valor de una persona no depende de los comentarios o likes que recibe en redes sociales. Cada usuario tiene la responsabilidad sobre lo que publica y comparte; la tecnología debe utilizarse para aprender, comunicarse y crear cosas positivas.</p>
+        </section>
+
+        <!-- 5. Prevención y Redes Sociales -->
+        <section id="prevencion">
+            <h2>5. Cómo Prevenir el Cyberbullying</h2>
+            <p>Las redes sociales como TikTok, Instagram y Facebook facilitan la difusión rápida de mensajes ofensivos. Por ello, la prevención mediante las siguientes medidas es indispensable:</p>
+            
+            <ol class="styled-list">
+                <li><strong>Educación digital:</strong> Enseñar a usar internet con responsabilidad.</li>
+                <li><strong>Comunicación familiar:</strong> Hablar de forma abierta sobre la seguridad digital.</li>
+                <li><strong>Configuración de privacidad:</strong> Proteger correctamente las cuentas y los datos personales.</li>
+                <li><strong>Denunciar contenido ofensivo:</strong> Utilizar las herramientas de las plataformas para reportar publicaciones dañinas.</li>
+                <li><strong>No compartir información privada:</strong> Evitar publicar datos personales o fotografías sensibles.</li>
+                <li><strong>Apoyar a las víctimas:</strong> Escuchar y ayudar a quienes sufren acoso.</li>
+                <li><strong>Promover valores y supervisión escolar:</strong> Fomentar la empatía y crear campañas o protocolos de apoyo en las escuelas.</li>
+            </ol>
+
+            <div class="alert-box">
+                <h4>¿Qué hacer si alguien sufre cyberbullying?</h4>
+                <ol>
+                    <li>No responder agresivamente.</li>
+                    <li>Guardar evidencias (capturas de pantalla).</li>
+                    <li>Bloquear al agresor.</li>
+                    <li>Reportar el contenido en la plataforma.</li>
+                    <li>Hablar con un adulto de confianza.</li>
+                    <li>Buscar ayuda psicológica si es necesario.</li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- 6. Recomendaciones y Soluciones -->
+        <section id="recomendaciones">
+            <h2>6. Posibles Soluciones y Recomendaciones</h2>
+            <p>En México, el cyberbullying es un problema creciente debido al amplio acceso a teléfonos inteligentes. Para combatirlo de manera conjunta entre escuelas, familias y estudiantes, se sugieren las siguientes soluciones:</p>
+            
+            <ul class="styled-list">
+                <li>Crear campañas escolares sobre respeto digital y realizar talleres de seguridad en internet.</li>
+                <li>Promover la empatía desde edades tempranas y establecer reglas claras para el uso de redes sociales.</li>
+                <li>Fomentar la denuncia de casos y capacitar formalmente a docentes y padres.</li>
+                <li>Fortalecer la salud mental, la autoestima y enseñar pensamiento crítico sobre los contenidos en redes.</li>
+                <li>Impulsar leyes, políticas contra el acoso digital y crear ambientes escolares seguros e inclusivos.</li>
+            </ul>
+
+            <h3>Conclusión</h3>
+            <p>La mejor forma de combatir el cyberbullying es mediante la educación, la empatía y el uso responsable de la tecnología. Detrás de cada perfil hay una persona real con emociones y sentimientos. Trabajando en equipo, será posible reducir el cyberbullying y promover una cultura digital basada en el respeto y la inclusión.</p>
+        </section>
+
+        <!-- 7. Fuentes Consultadas y Contacto -->
+        <section id="fuentes">
+            <h2>7. Fuentes Consultadas</h2>
+            <ul class="styled-list sources-list">
+                <li><strong>UNICEF</strong> – Acoso y violencia digital: <a href="https://www.unicef.org" target="_blank">www.unicef.org</a></li>
+                <li><strong>Gobierno de México</strong> – Seguridad en internet: <a href="https://www.gob.mx" target="_blank">www.gob.mx</a></li>
+                <li><strong>Common Sense Media</strong> – Cyberbullying: <a href="https://www.commonsensemedia.org" target="_blank">www.commonsensemedia.org</a></li>
+                <li><strong>Video recomendado:</strong> ¿Qué es el cyberbullying? <a href="https://www.youtube.com" target="_blank">Ver en YouTube</a></li>
+            </ul>
+        </section>
+
+    </div>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>Proyecto Escolar de Cultura Digital II — Objetivo: Informar, concientizar y promover el uso seguro de internet.</p>
+    </footer>
+
+</body>
+</html>
